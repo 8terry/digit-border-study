@@ -1,0 +1,40 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "split_seed": 2026,
+  "folds": 5,
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "modes": [
+    "fixed50",
+    "fixed75",
+    "fixed90",
+    "fixed95",
+    "fixed98",
+    "fixed100",
+    "resample",
+    "clean"
+  ],
+  "epochs": 60,
+  "fits": 120,
+  "classes": [
+    178,
+    182,
+    177,
+    183,
+    181,
+    182,
+    181,
+    179,
+    174,
+    180
+  ],
+  "data_sha256": "68aea062d35a127749050fa0e52dca09d6569ac08092c925610e0954e172dde2"
+}
